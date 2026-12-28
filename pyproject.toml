@@ -9,7 +9,7 @@ description = "Config-driven healthcare analytics pipeline: synthetic EHR data, 
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "zerowood" }]
+authors = [{ name = "zee-woodalston" }]
 keywords = ["healthcare", "data-engineering", "duckdb", "machine-learning", "readmission"]
 classifiers = [
   "Programming Language :: Python :: 3",

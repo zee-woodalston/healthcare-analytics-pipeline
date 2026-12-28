@@ -1,6 +1,6 @@
 # Healthcare Analytics Pipeline
 
-[![CI](https://github.com/zerowood/healthcare-analytics-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/zerowood/healthcare-analytics-pipeline/actions/workflows/ci.yml)
+[![CI](https://github.com/zee-woodalston/healthcare-analytics-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/zee-woodalston/healthcare-analytics-pipeline/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Data](https://img.shields.io/badge/data-100%25%20synthetic-brightgreen)
@@ -80,7 +80,7 @@ everything downstream, so a model is never trained on data that failed its quali
 ## Quick start
 
 ```bash
-git clone https://github.com/zerowood/healthcare-analytics-pipeline.git
+git clone https://github.com/zee-woodalston/healthcare-analytics-pipeline.git
 cd healthcare-analytics-pipeline
 make install          # virtualenv + package + dev tools + pre-commit hooks
 make run              # full pipeline, about 10 seconds on a laptop
